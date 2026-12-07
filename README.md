@@ -2,7 +2,7 @@ GitHub Repo URL: https://github.com/it24022-droid/OPEN_BOOK_Long_CT1
 
 # Spring Boot Cognitive Skills Assessment
 
-**Name:** Shayla Akter | **ID:** IT24022 | **Dept:** ICT, MBSTU
+**Name:** Shayla Akter | **ID:** IT24022 
 
 ---
 
